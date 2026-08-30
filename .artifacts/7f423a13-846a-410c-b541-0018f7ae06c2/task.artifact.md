@@ -1,0 +1,28 @@
+# Tasks - Build Clean Architecture Module
+
+- [ ] Update Dependencies & Configuration
+    - [ ] Update `libs.versions.toml`
+    - [ ] Update project `build.gradle.kts`
+    - [ ] Update app `build.gradle.kts`
+    - [ ] Update `AndroidManifest.xml`
+- [ ] Implement Domain Layer
+    - [ ] Create `User` model
+    - [ ] Create `UserRepository` interface
+    - [ ] Create `GetUsersUseCase`
+    - [ ] Create `LoginUseCase`
+- [ ] Implement Data Layer
+    - [ ] Create `UserDto`
+    - [ ] Create `UserDao` and `AppDatabase`
+    - [ ] Create `ApiService` and `ApiClient`
+    - [ ] Create `UserRepositoryImpl`
+- [ ] Implement DI & Infrastructure
+    - [ ] Create `ArchitectureApplication`
+    - [ ] Create `AppModule`
+- [ ] Implement Presentation Layer
+    - [ ] Create `LoginViewModel` and `LoginScreen`
+    - [ ] Create `HomeViewModel` and `HomeScreen`
+    - [ ] Create `AppNavigation`
+- [ ] Final Integration
+    - [ ] Update `MainActivity.kt`
+- [ ] Verification
+    - [ ] Gradle Sync and Build
